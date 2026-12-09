@@ -1,0 +1,24 @@
+# dependencies (no trailing slash: also ignores a symlinked node_modules)
+node_modules
+package-lock.json
+
+# engine caches and outputs (.remotion = Remotion's downloaded headless Chrome)
+.cache
+.remotion
+out
+stills
+_scratch
+
+# media and secrets
+*.mp4
+*.mov
+*.wav
+*.m4a
+*.flac
+.env
+.env.*
+
+# OS
+.DS_Store
+__pycache__
+*.pyc

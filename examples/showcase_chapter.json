@@ -1,0 +1,188 @@
+{
+  "chapterId": "showcase",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "durationSec": 46,
+  "arollVideo": null,
+  "roadmapLevels": [
+    {
+      "label": "Level 1 · Setup",
+      "steps": [
+        { "id": "install", "tag": "STEP 1", "title": "Install the skill", "sub": "One command, two minutes" },
+        { "id": "connect", "tag": "STEP 2", "title": "Connect tools", "sub": "Paste one link" },
+        { "id": "brief", "tag": "STEP 3", "title": "Write the brief", "sub": "One sentence is enough" }
+      ]
+    },
+    {
+      "label": "Level 2 · Hacks",
+      "steps": [
+        { "id": "plan", "tag": "HACK 1", "title": "Plan first", "sub": "Pictures before video" },
+        { "id": "references", "tag": "HACK 2", "title": "Reference pack", "sub": "Same faces every shot" },
+        { "id": "metaprompt", "tag": "HACK 3", "title": "Meta-prompting", "sub": "Let Claude write it" }
+      ]
+    },
+    {
+      "label": "Level 3 · Ship",
+      "steps": [
+        { "id": "draft", "tag": "STEP 7", "title": "Draft render", "sub": "Low-res test first" },
+        { "id": "final", "tag": "STEP 8", "title": "Final render", "sub": "One clean take" },
+        { "id": "publish", "tag": "BONUS", "title": "Publish", "sub": "Chapters and captions" }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "id": "title",
+      "from": 0,
+      "to": 5,
+      "kind": "editorialTitleCard",
+      "props": {
+        "background": "#121010",
+        "eyebrow": "PART 1",
+        "title": "The workflow",
+        "subtitle": "From one sentence to a finished video"
+      }
+    },
+    {
+      "id": "step-card",
+      "from": 5,
+      "to": 9,
+      "kind": "stepCard",
+      "props": {
+        "label": "Step #1",
+        "title": "Claude Code",
+        "typedText": "install the editing skill",
+        "typeAt": 5.45
+      }
+    },
+    {
+      "id": "visual-cards",
+      "from": 9,
+      "to": 15,
+      "kind": "dotMatrixDiagram",
+      "props": {
+        "eyebrow": "THE THREE PARTS",
+        "headline": "One idea. Three steps.",
+        "layout": "cards",
+        "cards": [
+          {
+            "caption": "Part 1",
+            "title": "The idea",
+            "body": "One sentence about what you want to make.",
+            "at": 9.4,
+            "icons": ["assets/icons/idea.svg"]
+          },
+          {
+            "caption": "Part 2",
+            "title": "The plan",
+            "body": "Script and storyboard before a single render.",
+            "hero": true,
+            "at": 10.3,
+            "icons": ["assets/icons/script.svg", "->", "assets/icons/board.svg"],
+            "accentBadge": "14 frames"
+          },
+          {
+            "caption": "Part 3",
+            "title": "The video",
+            "body": "One clean render, start to finish.",
+            "at": 11.2,
+            "icons": ["assets/icons/film.svg"],
+            "accentBadge": "45 seconds"
+          }
+        ]
+      }
+    },
+    {
+      "id": "flow-diagram",
+      "from": 15,
+      "to": 22,
+      "kind": "dotMatrixDiagram",
+      "props": {
+        "headline": "Your idea. A finished video.",
+        "layout": "flow",
+        "nodes": [
+          { "id": "idea", "title": "Your idea", "caption": "One sentence", "col": 0, "at": 15.4, "icons": ["assets/icons/idea.svg"] },
+          { "id": "director", "title": "Claude\nDirector", "caption": "writes + directs", "hero": true, "col": 1, "at": 16.3, "icons": ["assets/icons/chat.svg"] },
+          { "id": "board", "title": "Storyboard", "caption": "14 frames", "col": 2, "at": 17.4, "meter": "segments" },
+          { "id": "video", "title": "The video", "caption": "45 seconds", "col": 2, "at": 18.3, "meter": "line" }
+        ],
+        "edges": [
+          { "from": "idea", "to": "director" },
+          { "from": "director", "to": "board" },
+          { "from": "director", "to": "video" }
+        ],
+        "brace": { "at": 19.2 }
+      }
+    },
+    {
+      "id": "roadmap-level1",
+      "from": 22,
+      "to": 26,
+      "kind": "roadmap",
+      "props": {
+        "headline": "Level 1: Install the skill.",
+        "activeLevel": 1,
+        "revealedSteps": ["install"],
+        "faceCircle": false
+      }
+    },
+    {
+      "id": "roadmap-level2",
+      "from": 26,
+      "to": 30,
+      "kind": "roadmap",
+      "props": {
+        "headline": "Level 2: Build a reference pack.",
+        "subhead": "Hack 2 of 3: lock the look before you spend a credit.",
+        "activeLevel": 2,
+        "revealedSteps": ["plan", "references"],
+        "revealAt": 26.4,
+        "faceCircle": false
+      }
+    },
+    {
+      "id": "table",
+      "from": 30,
+      "to": 36,
+      "kind": "comparisonTable",
+      "props": {
+        "eyebrow": "TWO WAYS TO WORK",
+        "headline": "The real trade-off.",
+        "columns": [{ "label": "With a plan", "winner": true }, { "label": "Prompt and pray" }],
+        "rows": [
+          { "label": "Takes to a keeper", "cells": [{ "text": "One or two", "at": 30.6 }, { "text": "Ten plus", "at": 31.2 }] },
+          { "label": "Same faces every shot", "cells": [{ "text": "Yes", "at": 31.8 }, { "text": "Rarely", "at": 32.4 }] },
+          {
+            "label": "Cost per video",
+            "cells": [
+              { "text": "Low", "at": 33.0, "bar": { "value": 0.35, "tone": "coral" } },
+              { "text": "High", "at": 33.6, "bar": { "value": 1, "tone": "dark" } }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "claude-chat",
+      "from": 36,
+      "to": 46,
+      "kind": "claudeDemo",
+      "props": {
+        "mode": "chat",
+        "attachments": [{ "name": "Director_Skill.md" }, { "name": "Storyboard_14_Frames.png", "at": 36.3 }],
+        "prompt": {
+          "text": "Use the skill. Turn this storyboard into one 45-second video prompt: fourteen shots, every line of dialogue in braces.",
+          "at": 36.6,
+          "cps": 48
+        },
+        "selections": [{ "text": "fourteen shots", "at": 39.4, "sweepSec": 0.5 }],
+        "sendAt": 40.2,
+        "response": [
+          { "type": "text", "text": "Here is the shot plan. Each shot names its own camera move, and every spoken line sits in braces.", "at": 41.0 },
+          { "type": "beats", "title": "Shot plan", "items": ["Wide establishing shot", "Push in on the hero", "Over-the-shoulder reveal", "Close-up reaction"], "at": 42.4 }
+        ]
+      }
+    }
+  ]
+}

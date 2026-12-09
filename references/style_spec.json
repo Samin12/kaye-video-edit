@@ -1,0 +1,1341 @@
+{
+ "_meta": {
+  "purpose": "Machine-readable editing style measured from a public kaye.creatives tutorial (inspiration only, not affiliated). Companion to STYLE_BIBLE.md.",
+  "human_version": "STYLE_BIBLE.md (same folder)",
+  "frame": {
+   "width": 1920,
+   "height": 1080,
+   "note": "All px values assume 1920x1080. Scale linearly for other sizes."
+  },
+  "confidence_keys": {
+   "M": "measured from the file by script",
+   "E": "estimated by eye from native 1920px frames, about 5% accuracy",
+   "I": "inferred, not confirmable from the file (e.g. font names)",
+   "L": "heard on AI listening passes over the public video, not verified by measurement; two passes disagreed on details"
+  },
+  "sections": {
+   "reference_*": "what the reference video does"
+  },
+  "generated": "2026-12-08"
+ },
+ "source": {
+  "url": "https://www.youtube.com/watch?v=AsvN_feasyY",
+  "title": "How To Make Insane Motion Graphics With Opus 5.5 (Claude Motion)",
+  "channel": "kaye.creatives",
+  "upload_date": "2026-10-14",
+  "view_count_at_download": 767603,
+  "file": "ref.mp4",
+  "duration_s": 743.76,
+  "width": 1920,
+  "height": 1080,
+  "fps": 23.976,
+  "video_codec": "av1",
+  "audio": "aac 44.1kHz stereo (near mono)"
+ },
+ "chapters": [
+  {
+   "start_s": 0,
+   "title": "Intro: No After Effects? I Challenged Claude Motion",
+   "on_screen_marker": "10 s ident, then hook with coral lower-third 'What if' at 9.97 s"
+  },
+  {
+   "start_s": 120,
+   "title": "Test 1: Editing Motion Graphics on Top of Raw Footage",
+   "on_screen_marker": "Step #1 card at 126.25 s (3.5 s long)"
+  },
+  {
+   "start_s": 400,
+   "title": "Claude vs My Designer: 34 Minutes vs 5 Hours",
+   "on_screen_marker": "VS. card at 404.53 s (5.0 s), comparison card at 409.49 s"
+  },
+  {
+   "start_s": 435,
+   "title": "Test 2: 5-Sec Launch Intro From Scratch in 20 Minutes",
+   "on_screen_marker": "lower-third 'Footage' at about 437 s, Step #2 card at 458.4 s (2.9 s)"
+  },
+  {
+   "start_s": 590,
+   "title": "Verdict: Can Claude Replace a Pro Designer?",
+   "on_screen_marker": "lower-third 'AI or pro?' at about 581 s, comparison card at about 595 s, 'The math' at about 629.5 s"
+  }
+ ],
+ "cut_cadence": {
+  "confidence": "M",
+  "headline": "editorial",
+  "editorial": {
+   "definition": "her own edit decisions; each showcased clip (ident, borrowed reel, finished-video playback, comparison card) counts as one unit",
+   "units": 203,
+   "per_minute": 16.4,
+   "unit_length_s": {
+    "median": 1.84,
+    "mean": 3.66
+   },
+   "by_chapter": {
+    "intro": {
+     "units": 53,
+     "per_min": 26.5,
+     "median_s": 1.5,
+     "mean_s": 2.38
+    },
+    "test_1": {
+     "units": 62,
+     "per_min": 13.3,
+     "median_s": 2.65,
+     "mean_s": 4.45
+    },
+    "claude_vs_designer": {
+     "units": 4,
+     "per_min": 6.9,
+     "median_s": 6.88,
+     "mean_s": 8.3
+    },
+    "test_2": {
+     "units": 53,
+     "per_min": 20.5,
+     "median_s": 1.42,
+     "mean_s": 2.95
+    },
+    "verdict": {
+     "units": 31,
+     "per_min": 12.1,
+     "median_s": 2.96,
+     "mean_s": 4.91
+    }
+   },
+   "by_type": {
+    "camera_wide": {
+     "n": 45,
+     "time_s": 189.1,
+     "share": 0.254,
+     "median_s": 3.71,
+     "p90_s": 7.57,
+     "max_s": 13.26
+    },
+    "camera_close": {
+     "n": 16,
+     "time_s": 52.2,
+     "share": 0.07,
+     "median_s": 3.35,
+     "p90_s": 5.36,
+     "max_s": 6.38
+    },
+    "light_graphics_and_ui": {
+     "n": 45,
+     "time_s": 161.0,
+     "share": 0.217,
+     "median_s": 1.17,
+     "p90_s": 12.69,
+     "max_s": 29.82
+    },
+    "broll_and_dark": {
+     "n": 85,
+     "time_s": 201.1,
+     "share": 0.27,
+     "median_s": 0.96,
+     "p90_s": 6.19,
+     "max_s": 22.73
+    },
+    "showcased_clip": {
+     "n": 12,
+     "time_s": 140.2,
+     "share": 0.189,
+     "median_s": 10.53,
+     "p90_s": 21.12,
+     "max_s": 22.86
+    }
+   },
+   "showcase_windows": [
+    {
+     "start": 0.0,
+     "end": 9.97,
+     "name": "channel ident"
+    },
+    {
+     "start": 59.06,
+     "end": 65.94,
+     "name": "borrowed reel"
+    },
+    {
+     "start": 73.82,
+     "end": 75.78,
+     "name": "borrowed reel (trikstr)"
+    },
+    {
+     "start": 75.78,
+     "end": 78.83,
+     "name": "borrowed reel (aflow)"
+    },
+    {
+     "start": 78.83,
+     "end": 81.92,
+     "name": "borrowed reel (Google)"
+    },
+    {
+     "start": 302.09,
+     "end": 323.61,
+     "name": "Test 1 v1 playback on canvas card"
+    },
+    {
+     "start": 373.29,
+     "end": 390.52,
+     "name": "Test 1 v2 playback on canvas card"
+    },
+    {
+     "start": 393.64,
+     "end": 401.9,
+     "name": "Test 1 v2 playback (cont.)"
+    },
+    {
+     "start": 409.49,
+     "end": 426.3,
+     "name": "comparison card 1"
+    },
+    {
+     "start": 541.17,
+     "end": 552.26,
+     "name": "Test 2 v1 playback in screen recording"
+    },
+    {
+     "start": 562.73,
+     "end": 580.2,
+     "name": "Test 2 v2 playback"
+    },
+    {
+     "start": 595.97,
+     "end": 618.83,
+     "name": "comparison card 2"
+    }
+   ],
+   "note": "showcase windows set by hand from contact sheets; b-roll count still includes her own fast montages"
+  },
+  "all_picture_changes": {
+   "shots": 308,
+   "hard_cuts": 307,
+   "per_minute": 24.8,
+   "shot_length_s": {
+    "median": 1.21,
+    "mean": 2.41
+   },
+   "by_chapter": {
+    "intro": {
+     "cuts_per_min": 36.5,
+     "median_shot_s": 1.17,
+     "mean_shot_s": 1.73,
+     "camera_share": 0.37
+    },
+    "test_1": {
+     "cuts_per_min": 21.0,
+     "median_shot_s": 1.4,
+     "mean_shot_s": 2.8,
+     "camera_share": 0.28
+    },
+    "claude_vs_designer": {
+     "cuts_per_min": 15.4,
+     "median_shot_s": 2.63,
+     "mean_shot_s": 3.77,
+     "camera_share": 0.33
+    },
+    "test_2": {
+     "cuts_per_min": 31.4,
+     "median_shot_s": 1.04,
+     "mean_shot_s": 1.93,
+     "camera_share": 0.4
+    },
+    "verdict": {
+     "cuts_per_min": 18.3,
+     "median_shot_s": 1.71,
+     "mean_shot_s": 3.23,
+     "camera_share": 0.3
+    }
+   },
+   "by_shot_type": {
+    "camera_wide": {
+     "shots": 45,
+     "time_s": 189.1,
+     "share": 0.254,
+     "median_s": 3.71,
+     "p90_s": 7.57,
+     "max_s": 13.26
+    },
+    "camera_close": {
+     "shots": 16,
+     "time_s": 52.2,
+     "share": 0.07,
+     "median_s": 3.35,
+     "p90_s": 5.36,
+     "max_s": 6.38
+    },
+    "light_graphics_and_ui": {
+     "shots": 120,
+     "time_s": 261.6,
+     "share": 0.352,
+     "median_s": 1.1,
+     "p90_s": 3.63,
+     "max_s": 29.82
+    },
+    "broll_and_dark": {
+     "shots": 127,
+     "time_s": 240.6,
+     "share": 0.324,
+     "median_s": 0.92,
+     "p90_s": 4.41,
+     "max_s": 22.73
+    }
+   },
+   "note": "includes 117 shots inside showcased clips; not her edit pacing"
+  },
+  "camera_share_by_chapter": {
+   "intro": 0.37,
+   "test_1": 0.28,
+   "claude_vs_designer": 0.33,
+   "test_2": 0.4,
+   "verdict": 0.3
+  },
+  "camera_block_s": {
+   "median": 6.53,
+   "p90": 12.36,
+   "max": 21.73,
+   "note": "consecutive camera shots merged"
+  },
+  "away_from_face_s": {
+   "median": 10.4,
+   "p90": 25.7,
+   "max": 71.4
+  },
+  "speech_gaps_over_0_45s": 46,
+  "transition_type": "hard cut",
+  "dissolves": false
+ },
+ "camera": {
+  "setup": {
+   "confidence": "M/E",
+   "cameras": 2,
+   "a_cam": "wide, frontal, eye level, subject centred, full seated body, soft foreground table",
+   "b_cam": "close-up from about 45 degrees to subject's left, head and shoulders, shallow depth of field, subject right of centre",
+   "b_cam_is_separate_camera": true,
+   "aspect": "16:9 full frame",
+   "letterbox": false,
+   "border_or_rounded_corners_on_camera": false
+  },
+  "a_cam_punch_levels": {
+   "confidence": "M",
+   "anchor_px": [
+    960,
+    540
+   ],
+   "levels": [
+    {
+     "scale": 1.0,
+     "shots": 19,
+     "time_s": 94.3
+    },
+    {
+     "scale": 1.1,
+     "shots": 7,
+     "time_s": 19.1
+    },
+    {
+     "scale": 1.15,
+     "shots": 8,
+     "time_s": 32.3
+    },
+    {
+     "scale": 1.2,
+     "shots": 4,
+     "time_s": 13.9
+    }
+   ],
+   "change_only_at_cuts": true
+  },
+  "b_cam_levels": {
+   "confidence": "M",
+   "levels": [
+    1.0
+   ],
+   "note": "framing never changes between shots; within-shot scale exactly 1.000 on 14 of 14 close-up shots. Lamp tracker is too noisy on this camera."
+  },
+  "continuous_zoom": {
+   "confidence": "M",
+   "wide_shots_total": 45,
+   "wide_shots_measured": 40,
+   "locked_off": 36,
+   "locked_off_threshold_pct_per_s": 0.15,
+   "confirmed_push_ins": [
+    {
+     "start_s": 9.97,
+     "end_s": 16.47,
+     "scale_from": 1.101,
+     "scale_to": 1.146,
+     "pct_total": 4.1,
+     "pct_per_s": 0.63,
+     "context": "opening hook line"
+    },
+    {
+     "start_s": 650.9,
+     "end_s": 653.6,
+     "scale_from": 1.149,
+     "scale_to": 1.248,
+     "pct_total": 8.7,
+     "pct_per_s": 2.4,
+     "context": "emphasis line 'Just think about it'",
+     "note": "end scale less certain"
+    }
+   ],
+   "unreadable_wide_shots": 2
+  },
+  "vignette": {
+   "confidence": "M",
+   "post_vignette_over_edit": false,
+   "evidence": "Brightness ratio of the same background content at 1.15x and 1.20x vs 1.00x is 1.000 at every radius from 0.3 to 1.0. A vignette applied over the edit would darken content pushed to the frame edge.",
+   "cannot_rule_out": "vignette or lens falloff baked into the camera clip before the punch-in (indistinguishable from set lighting)",
+   "a_cam_avg": {
+    "centre_luma": 128.0,
+    "corners_TL_TR_BL_BR": [
+     101.2,
+     43.3,
+     95.6,
+     76.7
+    ],
+    "mean_luma": 78.1
+   },
+   "b_cam_avg": {
+    "centre_luma": 87.3,
+    "corners_TL_TR_BL_BR": [
+     84.3,
+     29.9,
+     34.3,
+     36.8
+    ],
+    "mean_luma": 75.6
+   }
+  },
+  "grade": {
+   "confidence": "M",
+   "a_cam_mean_rgb": [
+    88.4,
+    76.4,
+    65.0
+   ],
+   "b_cam_mean_rgb": [
+    85.9,
+    74.3,
+    58.0
+   ],
+   "black_point_luma_p1": {
+    "a_cam": 9.9,
+    "b_cam": 12.0
+   },
+   "median_luma": {
+    "a_cam": 56.8,
+    "b_cam": 59.0
+   },
+   "character": "warm, low-key, practical lamps, lifted blacks, no visible grain or bloom",
+   "grain": {
+    "value": false,
+    "confidence": "E"
+   },
+   "glow": {
+    "value": false,
+    "confidence": "E"
+   }
+  }
+ },
+ "lower_third": {
+  "name": "coral title + typed line",
+  "count": {
+   "lower_thirds": 19,
+   "title_cards_over_broll": 5,
+   "avg_interval_s": 31,
+   "confidence": "M"
+  },
+  "title": {
+   "color": {
+    "hex": "#DA7656",
+    "confidence": "M"
+   },
+   "font": {
+    "closest_match": "Fraunces Italic",
+    "weight": 600,
+    "confidence": "I"
+   },
+   "font_size_px": {
+    "value": 130,
+    "range": [
+     128,
+     135
+    ],
+    "cap_height_px": 90,
+    "confidence": "E"
+   },
+   "letter_spacing_em": {
+    "value": -0.02,
+    "confidence": "E"
+   },
+   "word_gap_em": {
+    "value": 0.12,
+    "confidence": "E"
+   },
+   "words": [
+    1,
+    3
+   ],
+   "position_wide": {
+    "x": 222,
+    "baseline_y": 728,
+    "confidence": "E"
+   },
+   "position_close": {
+    "x": 220,
+    "baseline_y": 672,
+    "confidence": "E"
+   }
+  },
+  "subline": {
+   "color": {
+    "hex": "#FFFFFD",
+    "confidence": "M"
+   },
+   "font": {
+    "closest_match": "Outfit Medium",
+    "alt": "Poppins Medium",
+    "weight": 500,
+    "confidence": "I"
+   },
+   "font_size_px": {
+    "value": 40,
+    "confidence": "E"
+   },
+   "line_height_px": {
+    "value": 48,
+    "confidence": "E"
+   },
+   "baseline_offset_below_title_px": {
+    "value": 58,
+    "confidence": "E"
+   },
+   "max_width_px": {
+    "value": 620,
+    "confidence": "E"
+   },
+   "max_lines": 2,
+   "case": "sentence",
+   "words": [
+    3,
+    10
+   ]
+  },
+  "background_box": false,
+  "stroke": false,
+  "animation": {
+   "confidence": "M",
+   "fps_basis": 24,
+   "title_start_frames_after_cut": 2,
+   "title_in": "each word rises from behind a baseline mask",
+   "title_word_duration_frames": 5,
+   "title_word_stagger_frames": 4,
+   "subline_in": "typewriter, 1 character per frame, newest character at about 50% opacity",
+   "subline_start_frames_after_cut": 17,
+   "subline_chars_per_s": 24,
+   "hold": "to end of shot, fixed in screen space (does not scale with camera push)",
+   "out": "slide down + fade",
+   "out_duration_frames": 4,
+   "out_ends_frames_before_cut": 2
+  },
+  "sfx": {
+   "value": "soft swish / paper rustle / muted pop on title",
+   "confidence": "L"
+  },
+  "duration_s": {
+   "min": 2.3,
+   "max": 6.5,
+   "confidence": "M"
+  },
+  "variants": [
+   "title + subline (default)",
+   "small white line above, coral title below",
+   "white / coral / white three-line",
+   "two coral lines + white line",
+   "stat: small white, big coral number, small white",
+   "title only over screen recording, bottom-left, about 75 px, x=55, baseline 1035 (E)",
+   "title only on close-up"
+  ],
+  "inventory": [
+   {
+    "t": "0:10",
+    "title": "What if",
+    "type": "lower_third"
+   },
+   {
+    "t": "0:34",
+    "title": "In this video...",
+    "type": "over_screen_recording"
+   },
+   {
+    "t": "0:45",
+    "title": "Saving you",
+    "type": "lower_third_close"
+   },
+   {
+    "t": "1:07",
+    "title": "Real test",
+    "type": "lower_third"
+   },
+   {
+    "t": "1:23",
+    "title": "get stuck",
+    "type": "lower_third_inverted"
+   },
+   {
+    "t": "1:25",
+    "title": "The hurdle",
+    "type": "title_card"
+   },
+   {
+    "t": "1:42",
+    "title": "Two tests",
+    "type": "lower_third"
+   },
+   {
+    "t": "1:51",
+    "title": "Direct it",
+    "type": "title_card"
+   },
+   {
+    "t": "2:06",
+    "title": "Step #1",
+    "type": "step_card"
+   },
+   {
+    "t": "2:11",
+    "title": "breakdown",
+    "type": "lower_third_three_line"
+   },
+   {
+    "t": "2:28",
+    "title": "The rule",
+    "type": "title_card"
+   },
+   {
+    "t": "2:53",
+    "title": "Secret skill",
+    "type": "lower_third_close"
+   },
+   {
+    "t": "3:00",
+    "title": "Prompting",
+    "type": "lower_third"
+   },
+   {
+    "t": "4:39",
+    "title": "AI myth",
+    "type": "lower_third"
+   },
+   {
+    "t": "5:25",
+    "title": "This is why we test",
+    "type": "title_card"
+   },
+   {
+    "t": "6:02",
+    "title": "10%",
+    "type": "lower_third_stat"
+   },
+   {
+    "t": "6:32",
+    "title": "Look close",
+    "type": "lower_third"
+   },
+   {
+    "t": "7:17",
+    "title": "Footage",
+    "type": "lower_third_close"
+   },
+   {
+    "t": "7:31",
+    "title": "Compare",
+    "type": "lower_third"
+   },
+   {
+    "t": "7:38",
+    "title": "Step #2",
+    "type": "step_card"
+   },
+   {
+    "t": "8:12",
+    "title": "that changes everything",
+    "type": "lower_third_two_coral"
+   },
+   {
+    "t": "9:18",
+    "title": "Round two",
+    "type": "lower_third"
+   },
+   {
+    "t": "9:41",
+    "title": "AI or pro?",
+    "type": "lower_third"
+   },
+   {
+    "t": "10:20",
+    "title": "20 minutes",
+    "type": "lower_third"
+   },
+   {
+    "t": "10:29",
+    "title": "The math",
+    "type": "lower_third"
+   },
+   {
+    "t": "11:14",
+    "title": "Is Claude replacing motion designers?",
+    "type": "title_card"
+   }
+  ]
+ },
+ "title_cards": {
+  "coral_title_over_broll": {
+   "count": 5,
+   "background": "full-screen slow macro or abstract b-roll (backlit leaf on black, drops on amber glass, bleeding ink, striped fabric)",
+   "title": "same as lower_third.title, centred in upper half",
+   "title_cap_height_px": {
+    "value": 95,
+    "confidence": "E"
+   },
+   "title_baseline_y": {
+    "value": 322,
+    "confidence": "E"
+   },
+   "subline_baseline_y": {
+    "value": 388,
+    "confidence": "E"
+   },
+   "subline_align": "left edge of title",
+   "animation": "same as lower_third.animation; subline starts about 0.75 s after cut",
+   "duration_s": {
+    "min": 1.2,
+    "max": 7.5,
+    "confidence": "M"
+   },
+   "multi_background_variant": "'Direct it' cuts through 4 backgrounds, about 1 s each, title colour switches per background (coral, teal, navy, coral)"
+  },
+  "step_card": {
+   "count": 2,
+   "instances": [
+    {
+     "start_s": 126.25,
+     "duration_s": 3.5,
+     "label": "Step #1",
+     "picture": "top-down paper-craft typing shot, search bar types 'editing on top of raw footage'"
+    },
+    {
+     "start_s": 458.4,
+     "duration_s": 2.9,
+     "label": "Step #2",
+     "picture": "magnifying glass over printed page landing on 'Launch Style Motion Graphics'"
+    }
+   ],
+   "label_font": {
+    "closest_match": "Fraunces Italic",
+    "confidence": "I"
+   },
+   "label_color": {
+    "hex": "#23201C",
+    "confidence": "M"
+   },
+   "label_cap_height_px": {
+    "step_1": 115,
+    "step_2": 60,
+    "confidence": "E"
+   },
+   "label_position": "top-left, x about 155",
+   "colors": {
+    "paper": "#ECE1D3",
+    "tag_peach": "#F0AE8F",
+    "input_bar": "#F2E3D0",
+    "highlight": "#EBB392",
+    "confidence": "M"
+   },
+   "audio": {
+    "value": "music drops out, keyboard typing foley on Step #1; music dips on Step #2",
+    "confidence": "L"
+   }
+  },
+  "vs_card": {
+   "start_s": 404.53,
+   "duration_s": 5.0,
+   "description": "generated split image, thin purple centre line, large purple serif italic 'VS.' centred"
+  }
+ },
+ "screen_recording": {
+  "framing": {
+   "full_bleed": true,
+   "browser_chrome": false,
+   "window_frame": false,
+   "background_canvas": false,
+   "rounded_corners": false,
+   "drop_shadow": false,
+   "confidence": "M/E"
+  },
+  "zoom": {
+   "typical_scale_vs_fit": {
+    "range": [
+     1.25,
+     1.5
+    ],
+    "confidence": "E"
+   },
+   "small_dialog_scale_vs_fit": {
+    "value": 2.0,
+    "confidence": "E"
+   },
+   "rendered_text_px": {
+    "range": [
+     23,
+     28
+    ],
+    "confidence": "E"
+   },
+   "glide_duration_s": {
+    "range": [
+     0.2,
+     0.5
+    ],
+    "confidence": "E"
+   },
+   "easing": "ease in-out",
+   "measured_in_shot_push_ins": [
+    {
+     "start_s": 34.45,
+     "scale": 1.17
+    },
+    {
+     "start_s": 249.04,
+     "scale": 1.2,
+     "note": "search capped at 1.20"
+    },
+    {
+     "start_s": 519.44,
+     "scale": 1.205,
+     "note": "search capped at 1.20"
+    },
+    {
+     "start_s": 555.35,
+     "scale": 1.204,
+     "note": "search capped at 1.20"
+    }
+   ],
+   "confidence": "M"
+  },
+  "longest_hold_s": {
+   "value": 29.82,
+   "start_s": 249.04,
+   "confidence": "M"
+  },
+  "cursor": {
+   "style": "black macOS arrow, hand over buttons",
+   "scale": {
+    "range": [
+     1.5,
+     2.0
+    ],
+    "confidence": "E"
+   }
+  },
+  "phrase_highlight": {
+   "method": "real text selection dragged over the spoken phrase",
+   "color": {
+    "hex": "#B4D7FE",
+    "confidence": "M"
+   }
+  },
+  "spotlight_on_dark_pages": {
+   "value": "focus block sharp, surroundings dimmed and blurred",
+   "confidence": "E"
+  },
+  "typing": "prompts type on in real time or slightly sped up",
+  "click_sfx": {
+   "value": "mouse click per button press",
+   "confidence": "L"
+  },
+  "ui_colors": {
+   "background": "#FCFCFC",
+   "text": "#252625",
+   "confidence": "M"
+  },
+  "exit": "hard cut, sometimes a 1-2 frame fade"
+ },
+ "face_bubble": {
+  "used_at_s": [
+   249,
+   320,
+   440,
+   540
+  ],
+  "shape": "circle",
+  "border": false,
+  "shadow": false,
+  "on_full_bleed_recording": {
+   "diameter_px": {
+    "value": 314,
+    "confidence": "M/E"
+   },
+   "center_px": {
+    "value": [
+     1682,
+     864
+    ],
+    "confidence": "M/E"
+   },
+   "margin_right_px": 82,
+   "margin_bottom_px": 58
+  },
+  "on_canvas_card": {
+   "diameter_px": {
+    "value": 340,
+    "confidence": "E"
+   },
+   "center_px": {
+    "value": [
+     1635,
+     772
+    ],
+    "confidence": "E"
+   },
+   "note": "overlaps the card's bottom-right corner"
+  },
+  "source": "close-up camera cropped to face",
+  "in_animation": {
+   "type": "fade + scale up",
+   "duration_frames": 8,
+   "delay_after_cut_s": 0.15,
+   "confidence": "M"
+  }
+ },
+ "canvas_card": {
+  "purpose": "showing a finished video inside her edit",
+  "canvas_color": {
+   "hex": "#F7F7F0",
+   "confidence": "M"
+  },
+  "canvas_texture": {
+   "description": "rows of small ASCII characters (digits, dashes, equals, slashes) forming loose curves, slow drift",
+   "color": {
+    "hex": "#999992",
+    "confidence": "M"
+   }
+  },
+  "card": {
+   "x": 360,
+   "y": 90,
+   "width": 1200,
+   "height": 900,
+   "aspect": "4:3",
+   "corner_radius_px": 40,
+   "confidence": "M"
+  },
+  "border": false,
+  "shadow": false,
+  "alt_canvases": [
+   {
+    "color": "#FAFAF8",
+    "texture": "scattered grey digit specks",
+    "from_s": 375
+   },
+   {
+    "color": "warm pink-tinted off-white",
+    "texture": "coral specks and curves",
+    "from_s": 595,
+    "confidence": "E"
+   }
+  ]
+ },
+ "motion_graphics": {
+  "rule": "every element appears at the moment it is spoken",
+  "flow_diagram": {
+   "ground": "#FFFFFF",
+   "background_art": {
+    "description": "coral dot-matrix globe",
+    "color": "#EA8F84"
+   },
+   "headline": {
+    "font_match": "Newsreader Medium",
+    "cap_height_px": 62,
+    "color": "#0F0E0E",
+    "ends_with_full_stop": true
+   },
+   "box": {
+    "fill": "#FFFEFE",
+    "radius_px": 20,
+    "border": "hairline"
+   },
+   "hero_box": {
+    "fill": "#D26E50",
+    "text": "dark serif",
+    "caption": "monospace"
+   },
+   "connectors": "dashed coral",
+   "secondary_text": "#585854",
+   "bars": {
+    "sage": "#C5CAB2",
+    "coral": "#D26E4F"
+   }
+  },
+  "comparison_side_by_side": {
+   "ground": "#FAFAF8",
+   "plate": {
+    "fill": "#F3F0EF",
+    "width": 845,
+    "height": 480,
+    "radius_px": 14,
+    "left_x": 78,
+    "right_x": 998,
+    "y": 292,
+    "confidence": "E"
+   },
+   "inner_video_aspect": "4:3",
+   "label": {
+    "font_match": "DM Sans Medium",
+    "cap_height_px": 48,
+    "color": "#1D1B19"
+   },
+   "value": {
+    "color": "#C8623B",
+    "fade_in_delay_s": 1.2
+   },
+   "active_outline": {
+    "color": "#C06546",
+    "width_px": 2
+   },
+   "both_videos_play": true
+  },
+  "comparison_table": {
+   "ground": "#FFFFFF",
+   "eyebrow": {
+    "font_match": "JetBrains Mono",
+    "color": "#CC7E60",
+    "case": "upper",
+    "tracking_em": 0.12
+   },
+   "panel": {
+    "x": 120,
+    "y": 325,
+    "width": 1680,
+    "height": 640,
+    "radius_px": 24,
+    "fill": "#FEFEFB",
+    "rule": "#E3E3E1",
+    "confidence": "E"
+   },
+   "header_chip": "#D26E50",
+   "new_value_color": "#B14B38",
+   "settled_value_color": "#080806",
+   "bars": {
+    "track": "#CECEC1",
+    "fill": "#D26E50",
+    "long": "#6C6D65"
+   },
+   "reveal": "one cell at a time, as spoken"
+  },
+  "other": [
+   "app icons popping in around the head (about 100 px, tilted)",
+   "white handwritten notes with curved arrows",
+   "subscribe bar: avatar, channel name, pink pill #FA7A7A with bell, animated hand cursor",
+   "comment pill (pink) and typed comment in a white outlined pill, bottom centre",
+   "small grey creator credit at bottom-left on borrowed clips",
+   "literal generated b-roll per idea, plus a recurring coral block mascot"
+  ]
+ },
+ "palette": {
+  "confidence": "M (plus or minus 3 per channel after YouTube compression)",
+  "coral_signature": "#DA7656",
+  "coral_block": "#D26E50",
+  "coral_text_on_white": "#C8623B",
+  "coral_deep": "#B14B38",
+  "coral_outline": "#C06546",
+  "coral_pale": "#EA8F84",
+  "white_text": "#FFFFFD",
+  "ink": "#0F0E0E",
+  "ink_soft": "#1D1B19",
+  "text_secondary": "#585854",
+  "canvas_cream": "#F7F7F0",
+  "canvas_offwhite": "#FAFAF8",
+  "ground_white": "#FFFFFF",
+  "panel_fill": "#FEFEFB",
+  "video_plate": "#F3F0EF",
+  "rule": "#E3E3E1",
+  "ascii_texture": "#999992",
+  "sage": "#C5CAB2",
+  "bar_track": "#CECEC1",
+  "bar_dark": "#6C6D65",
+  "paper": "#ECE1D3",
+  "paper_tag_peach": "#F0AE8F",
+  "subscribe_pink": "#FA7A7A",
+  "selection_blue": "#B4D7FE"
+ },
+ "typography": {
+  "confidence": "I (matches by eye, not confirmed)",
+  "title_on_footage": {
+   "match": "Fraunces Italic",
+   "weight": 600,
+   "size_px": 130
+  },
+  "subline": {
+   "match": "Outfit Medium",
+   "size_px": 40,
+   "line_height_px": 48
+  },
+  "headline_on_white": {
+   "match": "Newsreader Medium",
+   "alt": "Source Serif 4",
+   "size_px": 88,
+   "tracking_em": -0.02
+  },
+  "box_title": {
+   "match": "Newsreader Medium",
+   "size_px": [
+    40,
+    56
+   ]
+  },
+  "cell_sans": {
+   "match": "DM Sans",
+   "alt": "Figtree",
+   "size_px": [
+    28,
+    32
+   ]
+  },
+  "comparison_label": {
+   "match": "DM Sans Medium",
+   "size_px": 66
+  },
+  "eyebrow_mono": {
+   "match": "JetBrains Mono",
+   "size_px": [
+    18,
+    20
+   ],
+   "tracking_em": 0.12,
+   "case": "upper"
+  },
+  "rules": [
+   "serif for meaning, sans for detail",
+   "sentence case",
+   "headlines on white end with a full stop",
+   "no outlines or boxes on text",
+   "no burned-in running captions"
+  ]
+ },
+ "audio": {
+  "loudness": {
+   "confidence": "M",
+   "integrated_lufs": -14.7,
+   "loudness_range_lu": 1.4,
+   "true_peak_dbfs": -0.7,
+   "mean_volume_db": -17.8,
+   "stereo_correlation": 0.983
+  },
+  "voice": {
+   "rms_median_dbfs": {
+    "value": -17.2,
+    "confidence": "M"
+   },
+   "rms_p90_dbfs": {
+    "value": -14.1,
+    "confidence": "M"
+   },
+   "processing": {
+    "value": "very dry, heavy compression and limiting, bright top end",
+    "confidence": "L"
+   },
+   "pauses_removed": {
+    "value": true,
+    "gaps_over_0_45s": 46,
+    "confidence": "M"
+   }
+  },
+  "music": {
+   "level_in_speech_gaps_dbfs": {
+    "median": -29.5,
+    "p25": -33.5,
+    "p75": -27.6,
+    "confidence": "M",
+    "caveat": "gap finder only kept stretches under -21.5 dBFS lasting 0.45 s or more (46 gaps); measures between words, not under them; may lean quiet"
+   },
+   "db_below_voice_median": {
+    "value": 12.3,
+    "confidence": "M (rough, see caveat)"
+   },
+   "db_below_voice_loud": {
+    "value": 15.4,
+    "confidence": "M (rough, see caveat)"
+   },
+   "db_below_voice_gemini": {
+    "range": [
+     18,
+     22
+    ],
+    "confidence": "L"
+   },
+   "level_without_voice_dbfs": {
+    "value": -16.7,
+    "note": "opening ident, median",
+    "confidence": "M"
+   },
+   "near_continuous": {
+    "value": true,
+    "moments_below_minus42_dbfs_s": [
+     352.8,
+     414.0,
+     522.4,
+     611.2
+    ],
+    "confidence": "M"
+   },
+   "first_bed_bpm": {
+    "value": 120.0,
+    "window_s": [
+     15,
+     70
+    ],
+    "confidence": "M"
+   },
+   "other_beds_bpm": {
+    "range": [
+     95,
+     130
+    ],
+    "confidence": "low"
+   },
+   "bass_present_windows_s": [
+    [
+     0,
+     73
+    ],
+    [
+     230,
+     339
+    ],
+    [
+     361,
+     410
+    ],
+    [
+     421,
+     439
+    ],
+    [
+     499,
+     511
+    ],
+    [
+     549,
+     592
+    ],
+    [
+     617,
+     667
+    ],
+    [
+     690,
+     739
+    ]
+   ],
+   "genre": {
+    "value": "warm upbeat lo-fi house / chill-hop for talking sections; lighter plucked-synth bed for walkthroughs",
+    "confidence": "L"
+   },
+   "track_count": {
+    "range": [
+     6,
+     8
+    ],
+    "confidence": "L"
+   },
+   "bed_changes": {
+    "value": "new bed at each major section (about 0:10, 0:17, 0:27, 2:10, 7:40, verdict/outro)",
+    "confidence": "L"
+   },
+   "drops": [
+    {
+     "t": "2:06-2:09",
+     "what": "music out under Step #1 card, typing foley alone",
+     "confidence": "L (both passes agree)"
+    },
+    {
+     "t": "5:02, 6:13, 9:01, 9:23",
+     "what": "bed muted while a finished clip plays with its own soundtrack at full level",
+     "confidence": "L (both passes agree; level map consistent)"
+    }
+   ],
+   "risers": {
+    "value": "short whoosh / reverse cymbal before clip playback at 4:59 and 9:21",
+    "confidence": "L"
+   }
+  },
+  "sfx": {
+   "on_camera_cuts": {
+    "value": false,
+    "confidence": "L",
+    "own_check": "high-band energy within 0.15 s of all cuts equals random baseline (median +11.7 dB both); test cannot separate SFX from sibilance and was not limited to camera cuts, so it does not prove the claim"
+   },
+   "stereo_bursts_within_0_2s_of_cut_pct": {
+    "value": 43,
+    "confidence": "M (weak evidence)"
+   },
+   "types": {
+    "confidence": "L",
+    "list": [
+     {
+      "type": "soft swish / paper rustle / muted pop",
+      "synced_to": "coral titles"
+     },
+     {
+      "type": "bubble pop",
+      "synced_to": "icons and small graphics popping in"
+     },
+     {
+      "type": "mouse click",
+      "synced_to": "each button press in screen recordings"
+     },
+     {
+      "type": "keyboard clatter",
+      "synced_to": "typing shots, Step #1 card"
+     },
+     {
+      "type": "bell ding + click",
+      "synced_to": "subscribe animations"
+     },
+     {
+      "type": "literal foley",
+      "synced_to": "picture content (crack, coins, brush, finger snap)"
+     },
+     {
+      "type": "pen squeak",
+      "synced_to": "handwritten arrow"
+     },
+     {
+      "type": "whoosh / riser",
+      "synced_to": "entry into full-screen clip playback"
+     },
+     {
+      "type": "thud / glitch",
+      "synced_to": "red X stamps"
+     }
+    ]
+   },
+   "density_per_min": {
+    "talking_head_and_graphics": [
+     12,
+     18
+    ],
+    "screen_recording": [
+     3,
+     6
+    ],
+    "confidence": "L"
+   },
+   "character": "soft, tactile, papery; no cinematic booms, no meme sounds"
+  }
+ }
+}

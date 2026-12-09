@@ -1,0 +1,128 @@
+[
+  {
+    "family": "Fraunces",
+    "style": "italic",
+    "weight": "500",
+    "file": "Fraunces-italic-500.woff2",
+    "bytes": 45656
+  },
+  {
+    "family": "Fraunces",
+    "style": "italic",
+    "weight": "600",
+    "file": "Fraunces-italic-600.woff2",
+    "bytes": 45656
+  },
+  {
+    "family": "Fraunces",
+    "style": "italic",
+    "weight": "700",
+    "file": "Fraunces-italic-700.woff2",
+    "bytes": 45656
+  },
+  {
+    "family": "Fraunces",
+    "style": "normal",
+    "weight": "600",
+    "file": "Fraunces-normal-600.woff2",
+    "bytes": 36620
+  },
+  {
+    "family": "Outfit",
+    "style": "normal",
+    "weight": "400",
+    "file": "Outfit-normal-400.woff2",
+    "bytes": 32292
+  },
+  {
+    "family": "Outfit",
+    "style": "normal",
+    "weight": "500",
+    "file": "Outfit-normal-500.woff2",
+    "bytes": 32292
+  },
+  {
+    "family": "Outfit",
+    "style": "normal",
+    "weight": "600",
+    "file": "Outfit-normal-600.woff2",
+    "bytes": 32292
+  },
+  {
+    "family": "Newsreader",
+    "style": "normal",
+    "weight": "400",
+    "file": "Newsreader-normal-400.woff2",
+    "bytes": 58084
+  },
+  {
+    "family": "Newsreader",
+    "style": "normal",
+    "weight": "500",
+    "file": "Newsreader-normal-500.woff2",
+    "bytes": 58084
+  },
+  {
+    "family": "Newsreader",
+    "style": "normal",
+    "weight": "600",
+    "file": "Newsreader-normal-600.woff2",
+    "bytes": 58084
+  },
+  {
+    "family": "Newsreader",
+    "style": "italic",
+    "weight": "500",
+    "file": "Newsreader-italic-500.woff2",
+    "bytes": 64520
+  },
+  {
+    "family": "DM Sans",
+    "style": "normal",
+    "weight": "400",
+    "file": "DMSans-normal-400.woff2",
+    "bytes": 36932
+  },
+  {
+    "family": "DM Sans",
+    "style": "normal",
+    "weight": "500",
+    "file": "DMSans-normal-500.woff2",
+    "bytes": 36932
+  },
+  {
+    "family": "DM Sans",
+    "style": "normal",
+    "weight": "600",
+    "file": "DMSans-normal-600.woff2",
+    "bytes": 36932
+  },
+  {
+    "family": "JetBrains Mono",
+    "style": "normal",
+    "weight": "400",
+    "file": "JetBrainsMono-normal-400.woff2",
+    "bytes": 40404
+  },
+  {
+    "family": "JetBrains Mono",
+    "style": "normal",
+    "weight": "500",
+    "file": "JetBrainsMono-normal-500.woff2",
+    "bytes": 40404
+  },
+  {
+    "family": "Caveat",
+    "style": "normal",
+    "weight": "500",
+    "file": "Caveat-normal-500.woff2",
+    "bytes": 74932
+  },
+  {
+    "family": "Caveat",
+    "style": "normal",
+    "weight": "600",
+    "file": "Caveat-normal-600.woff2",
+    "bytes": 74932
+  }
+]
