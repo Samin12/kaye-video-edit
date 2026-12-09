@@ -1,0 +1,39 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>split_compare</title>
+<!-- A 50/50 split with a clean white divider and crisp box labels.
+     Two plates (--plate and --plate-b), or one diptych plate. -->
+<style>
+{{BASE_CSS}}
+body { background: #000; }
+.half { position: absolute; top: 0; width: 640px; height: 720px; overflow: hidden; }
+.half img { width: 100%; height: 100%; object-fit: cover; object-position: {{FOCUS}}; display: block; }
+.left { left: 0; } .right { left: 640px; }
+.divider { position: absolute; left: 636px; top: 0; width: 8px; height: 720px; background: #fff; box-shadow: 0 0 18px rgba(0,0,0,.35); }
+.v-top_bars .divider { background: #111; box-shadow: none; left: 634px; width: 12px; }
+.lab-box { top: {{LY}}px; width: {{LW}}px; height: {{LH}}px; align-items: center; justify-content: center; }
+.lab-l { left: 20px; } .lab-r { left: 660px; }
+.lab { font-family: var(--condensed); text-transform: uppercase; line-height: 1; padding: .1em .22em .08em; letter-spacing: .01em; }
+.v-bottom_labels .lab { background: var(--red); color: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+.v-top_bars .lab-l .lab { background: var(--yellow); color: #111; }
+.v-top_bars .lab-r .lab { background: #111; color: var(--yellow); }
+</style></head>
+<body class="v-{{VARIANT}}">
+<div class="stage">
+  <!--IF:plate_b-->
+  <div class="half left"><img src="{{PLATE_URL}}" alt=""></div>
+  <div class="half right"><img src="{{PLATE_B_URL}}" alt=""></div>
+  <!--ENDIF:plate_b-->
+  <!--IF:single_plate--><img class="plate" src="{{PLATE_URL}}" alt=""><!--ENDIF:single_plate-->
+  <div class="divider"></div>
+  <div class="fitbox lab-box lab-l"><div class="fit lab" id="label_left" data-fit data-max="{{LMAX}}" data-min="28">{{LEFT}}</div></div>
+  <div class="fitbox lab-box lab-r"><div class="fit lab" id="label_right" data-fit data-max="{{LMAX}}" data-min="28">{{RIGHT}}</div></div>
+</div>
+<script>
+// Both labels share the smaller fitted size so they read as a pair.
+window.afterFit = function () {
+  const labs = [...document.querySelectorAll('.lab')];
+  const s = Math.min(...labs.map(l => parseFloat(l.style.fontSize)));
+  labs.forEach(l => l.style.fontSize = s + 'px');
+};
+{{FIT_JS}}</script>
+</body></html>

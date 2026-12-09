@@ -1,0 +1,26 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>script_callout</title>
+<!-- A cinematic film frame (optionally inset in a cream border), a rounded handwritten
+     note and a hand-drawn arrow pointing at the subject. -->
+<style>
+{{BASE_CSS}}
+body { background: var(--cream); }
+.v-frame .stage { background: var(--cream); }
+.v-frame .plate { inset: {{FRAME}}px; width: calc(100% - {{FRAME2}}px); height: calc(100% - {{FRAME2}}px); }
+.shade { position: absolute; inset: 0; background: radial-gradient(70% 60% at 85% 12%, rgba(0,0,0,.34), rgba(0,0,0,0) 70%); }
+.v-frame .shade { inset: {{FRAME}}px; }
+.note-box { left: {{TX}}px; top: {{TY}}px; width: {{TW}}px; height: {{TH}}px; align-items: center; justify-content: center; }
+.note { font-family: var(--{{HAND_FONT}}); color: #FFF7E4; line-height: 1; letter-spacing: .01em;
+  text-shadow: 0 3px 16px rgba(0,0,0,.42), 0 1px 2px rgba(0,0,0,.3); padding: .06em .1em .14em; }
+</style></head>
+<body class="v-{{VARIANT}}">
+<div class="stage">
+  <img class="plate" src="{{PLATE_URL}}" alt="">
+  <div class="shade"></div>
+  <div class="fitbox note-box">
+    <div class="fit note" id="note" data-fit data-max="150" data-min="40">{{TEXT_HTML}}</div>
+  </div>
+  <!--IF:arrow-->{{ARROW_SVG}}<!--ENDIF:arrow-->
+</div>
+<script>{{FIT_JS}}</script>
+</body></html>

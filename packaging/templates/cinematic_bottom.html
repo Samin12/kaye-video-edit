@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>cinematic_bottom</title>
+<!-- A dramatic full-bleed scene, a soft dark scrim rising from the bottom, and one line
+     of anchor type across the bottom-left, clear of the duration badge. -->
+<style>
+{{BASE_CSS}}
+.scrim { position: absolute; left: 0; right: 0; bottom: 0; height: {{SCRIM_H}}px;
+  background: linear-gradient(to top, rgba(0,0,0,{{SCRIM_A}}) 0%, rgba(0,0,0,{{SCRIM_A2}}) 45%, rgba(0,0,0,0) 100%); }
+.text-box { left: {{TX}}px; top: {{TY}}px; width: {{TW}}px; height: {{TH}}px; align-items: flex-end; justify-content: flex-start; padding-bottom: 6px; }
+.anchor { color: #fff; line-height: 1.02; text-shadow: 0 4px 22px rgba(0,0,0,.45), 0 1px 2px rgba(0,0,0,.35); padding: 0 .06em .04em; }
+.hl { color: var(--yellow); }
+.it { font-style: italic; padding-right: .09em; }
+.v-serif_duo .anchor, .v-script_italic .anchor { font-family: var(--serif); font-weight: 600; letter-spacing: -.015em; }
+.v-play_stat .anchor { font-family: var(--sans); font-weight: 600; letter-spacing: -.02em; }
+.v-play_stat .play { display: inline-block; width: .7em; height: .78em; margin-right: .16em; vertical-align: -.03em; }
+.v-play_stat .play svg { width: 100%; height: 100%; display: block; }
+.v-box .anchor { font-family: var(--condensed); text-transform: uppercase; letter-spacing: .005em; text-shadow: 0 4px 18px rgba(0,0,0,.4); }
+.v-box .box { background: var(--red); color: #fff; padding: .02em .16em .04em; margin-left: .12em; border-radius: .06em; text-shadow: none; }
+</style></head>
+<body class="v-{{VARIANT}}">
+<div class="stage">
+  <img class="plate" src="{{PLATE_URL}}" alt="">
+  <div class="scrim"></div>
+  <!--IF:starburst--><div class="burst" style="left:40px;top:40px;width:110px;height:110px">{{STARBURST_SVG}}</div><!--ENDIF:starburst-->
+  <div class="fitbox text-box">
+    <div class="fit anchor" id="anchor" data-fit data-max="{{FIT_MAX}}" data-min="44">{{TEXT_HTML}}</div>
+  </div>
+  <!--IF:subtext--><div class="fitbox" style="left:{{TX}}px;top:{{SUB_Y}}px;width:{{TW}}px;height:60px;align-items:center;justify-content:flex-start">
+    <div class="fit" data-fit data-role="secondary" data-max="44" data-min="20" style="font:600 44px/1 var(--sans);color:#fff;text-shadow:0 3px 14px rgba(0,0,0,.5)">{{SUBTEXT}}</div></div><!--ENDIF:subtext-->
+</div>
+<script>{{FIT_JS}}</script>
+</body></html>

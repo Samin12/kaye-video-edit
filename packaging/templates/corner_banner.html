@@ -1,0 +1,30 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>corner_banner</title>
+<!-- A full-bleed playful scene with one brand mark set in the top-right corner on a
+     crisp white cut banner (variant banner) or a soft white glow (variant clean). -->
+<style>
+{{BASE_CSS}}
+.banner { position: absolute; left: {{BX}}px; top: -14px; width: {{BW}}px; height: {{BH}}px; background: #fff;
+  clip-path: polygon(46px 0, 100% 0, 100% 100%, 0 100%);
+  transform: rotate(-1.6deg); transform-origin: 100% 0; box-shadow: 0 10px 30px rgba(0,0,0,.14); }
+.v-clean .banner { display: none; }
+.v-clean .glow { position: absolute; left: {{BX}}px; top: -40px; width: {{BW}}px; height: {{BHG}}px;
+  background: radial-gradient(closest-side, rgba(255,255,255,.95), rgba(255,255,255,.75) 60%, rgba(255,255,255,0)); }
+.mark-box { left: {{TX}}px; top: {{TY}}px; width: {{TW}}px; height: {{TH}}px; align-items: center; justify-content: flex-end; }
+.mark { color: var(--ink); line-height: 1; transform: rotate(-1.6deg); transform-origin: 100% 50%; }
+.mark .icon { display: inline-block; width: .9em; height: .9em; vertical-align: -.1em; margin-right: .1em; }
+.mark .icon svg { width: 100%; height: 100%; display: block; }
+.sub { position: absolute; right: 44px; top: {{SUBY}}px; font: 600 26px/1 var(--sans); color: var(--ink); letter-spacing: .02em; transform: rotate(-1.6deg); }
+</style></head>
+<body class="v-{{VARIANT}}">
+<div class="stage">
+  <img class="plate" src="{{PLATE_URL}}" alt="">
+  <div class="glow"></div>
+  <div class="banner"></div>
+  <div class="fitbox mark-box">
+    <div class="fit mark serif-title" id="mark" data-fit data-max="122" data-min="40"><!--IF:starburst--><span class="icon">{{STARBURST_SVG}}</span><!--ENDIF:starburst-->{{TEXT_HTML}}</div>
+  </div>
+  <!--IF:subtext--><div class="sub">{{SUBTEXT}}</div><!--ENDIF:subtext-->
+</div>
+<script>{{FIT_JS}}</script>
+</body></html>

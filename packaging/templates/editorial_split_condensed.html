@@ -1,0 +1,28 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>editorial_split_condensed</title>
+<!-- A close portrait on a warm light-grey backdrop, an ultra-bold condensed uppercase
+     stack on the empty side, and one hand-drawn black arrow curling back into the scene. -->
+<style>
+{{BASE_CSS}}
+.title-box { left: {{TX}}px; top: {{TY}}px; width: {{TW}}px; height: {{TH}}px; align-items: flex-start; justify-content: {{JUSTIFY}}; }
+.title { font-family: var(--condensed); color: #0B0B0B; line-height: .92; text-transform: uppercase; letter-spacing: -.01em; text-align: {{ALIGN}}; }
+.v-grunge .title { filter: url(#wear); }
+</style></head>
+<body class="v-{{VARIANT}}">
+<svg width="0" height="0" style="position:absolute">
+  <filter id="wear" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".14 .32" numOctaves="3" seed="11" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -10 7.6" result="holes"/>
+    <feComposite in="SourceGraphic" in2="holes" operator="in"/>
+  </filter>
+</svg>
+<div class="stage">
+  <img class="plate" src="{{PLATE_URL}}" alt="">
+  <div class="fitbox title-box">
+    <div class="fit title" id="title" data-fit data-max="190" data-min="44">{{TEXT_HTML}}</div>
+  </div>
+  <!--IF:arrow-->{{ARROW_SVG}}<!--ENDIF:arrow-->
+  <!--IF:starburst--><div class="burst" style="left:{{ICON_X}}px;top:{{ICON_Y}}px;width:90px;height:90px">{{STARBURST_SVG}}</div><!--ENDIF:starburst-->
+</div>
+<script>{{FIT_JS}}</script>
+</body></html>

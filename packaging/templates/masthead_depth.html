@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>masthead_depth</title>
+<!-- One giant word set like a magazine masthead behind the subject. With a transparent
+     cutout of the subject (--cutout auto on macOS, or a path to an RGBA PNG) the word
+     sits in depth behind them. -->
+<style>
+{{BASE_CSS}}
+.mast-box { left: {{TX}}px; top: {{TY}}px; width: {{TW}}px; height: {{TH}}px; align-items: center; justify-content: center; }
+.mast { line-height: .8; text-transform: uppercase; }
+.v-serif .mast { font-family: var(--masthead-serif); font-weight: 500; color: #0B0B0B; letter-spacing: .01em; transform: scaleY(1.22); transform-origin: center top; }
+.v-sans .mast { font-family: var(--condensed); color: {{MAST_COLOR}}; letter-spacing: 0; }
+.cutout { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{FOCUS}}; }
+.kicker-box { left: 340px; top: {{KY}}px; width: 600px; height: 60px; align-items: center; justify-content: center; }
+.kicker { background: #0B0B0B; color: #fff; font: 400 46px/1 var(--sans); padding: .08em .26em .14em; letter-spacing: -.02em; text-transform: lowercase; }
+</style></head>
+<body class="v-{{VARIANT}}">
+<div class="stage">
+  <img class="plate" src="{{PLATE_URL}}" alt="">
+  <div class="fitbox mast-box"><div class="fit mast" id="mast" data-fit data-max="340" data-min="80">{{TEXT_HTML}}</div></div>
+  <!--IF:cutout--><img class="cutout" src="{{CUTOUT_URL}}" alt=""><!--ENDIF:cutout-->
+  <!--IF:subtext--><div class="fitbox kicker-box"><div class="fit kicker" data-fit data-role="secondary" data-max="46" data-min="22">{{SUBTEXT}}</div></div><!--ENDIF:subtext-->
+</div>
+<script>{{FIT_JS}}</script>
+</body></html>

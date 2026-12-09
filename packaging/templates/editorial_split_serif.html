@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>editorial_split_serif</title>
+<!-- The scene lives on the left; a clean white editorial area on the right holds a
+     two-line semibold serif title. Variants: fade (the plate already has white space),
+     diagonal (a cut white panel), curve (a curved white panel). -->
+<style>
+{{BASE_CSS}}
+.panel { position: absolute; top: 0; bottom: 0; right: 0; }
+.v-fade .panel { display: none; }
+.v-diagonal .panel { left: 0; background: #fff; clip-path: polygon({{SEAM_TOP}}px 0, 1280px 0, 1280px 720px, {{SEAM_BOTTOM}}px 720px); }
+.v-diagonal .seam-shadow { position: absolute; inset: 0; background: rgba(0,0,0,.10); filter: blur(10px);
+  clip-path: polygon({{SEAM_TOP_S}}px 0, 1280px 0, 1280px 720px, {{SEAM_BOTTOM_S}}px 720px); }
+.v-curve .panel { display: none; }
+.title-box { left: {{TX}}px; top: {{TY}}px; width: {{TW}}px; height: {{TH}}px; align-items: center; justify-content: flex-start; }
+.title { color: #0D0D0D; line-height: .98; }
+.b1 { left: {{B1X}}px; top: 40px; width: 120px; height: 120px; transform: rotate(-8deg); }
+.b2 { left: {{B2X}}px; top: 520px; width: 70px; height: 70px; transform: rotate(18deg); }
+</style></head>
+<body class="v-{{VARIANT}}">
+<div class="stage">
+  <img class="plate" src="{{PLATE_URL}}" alt="">
+  <!--IF:diagonal--><div class="seam-shadow"></div><!--ENDIF:diagonal-->
+  <div class="panel"></div>
+  <!--IF:curve-->
+  <svg class="abs" style="left:0;top:0" width="1280" height="720" viewBox="0 0 1280 720">
+    <path d="M {{SEAM_TOP}} 0 C {{CURVE_C1}} 180, {{CURVE_C2}} 540, {{SEAM_BOTTOM}} 720 L 1280 720 L 1280 0 Z" fill="#fff"/>
+  </svg>
+  <!--ENDIF:curve-->
+  <!--IF:starburst--><div class="burst b1">{{STARBURST_SVG}}</div><div class="burst b2">{{STARBURST_SVG}}</div><!--ENDIF:starburst-->
+  <div class="fitbox title-box">
+    <div class="fit title serif-title" id="title" data-fit data-max="132" data-min="48">{{TEXT_HTML}}</div>
+  </div>
+</div>
+<script>{{FIT_JS}}</script>
+</body></html>

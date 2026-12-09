@@ -1,0 +1,31 @@
+/* Shared by every template. Fonts: the engine's bundled Google Fonts (engine/public/fonts)
+   plus two small OFL faces in templates/fonts, with system fallbacks so it renders anywhere. */
+{{FONT_FACES}}
+:root {
+  --ink: #111111;
+  --paper: #FFFFFF;
+  --panel: #F3F3F1;
+  --cream: #F7F1E3;
+  --coral: #F26B3A;
+  --yellow: #FFD400;
+  --red: #E1201B;
+  --serif: "KP Serif", "Iowan Old Style", Charter, Georgia, serif;
+  --masthead-serif: "KP Masthead", "Bodoni 72", Didot, Georgia, serif;
+  --condensed: "KP Condensed", "DIN Condensed", Impact, "Arial Narrow", sans-serif;
+  --sans: "KP Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --hand: "KP Hand", "Marker Felt", "Comic Sans MS", cursive;
+  --brush: "KP Brush", "KP Hand", "Marker Felt", cursive;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; width: 1280px; height: 720px; overflow: hidden; background: #fff; }
+body { -webkit-font-smoothing: antialiased; text-rendering: geometricPrecision; }
+.stage { position: relative; width: 1280px; height: 720px; overflow: hidden; }
+.plate { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {{FOCUS}}; display: block; }
+.fitbox { position: absolute; display: flex; }
+.fit { display: inline-block; white-space: nowrap; }
+.fit .line { display: block; white-space: nowrap; }
+svg.abs { position: absolute; overflow: visible; }
+.serif-title { font-family: var(--serif); font-weight: 600; letter-spacing: -0.025em; }
+.burst { position: absolute; filter: drop-shadow(0 6px 10px rgba(150,50,10,.22)); }
+.burst svg { width: 100%; height: 100%; display: block; }
+{{EXTRA_CSS}}
